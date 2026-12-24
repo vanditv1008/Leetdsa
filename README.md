@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/vanditv1008/Leetdsa/tree/master/0005-longest-palindromic-substring) |
 | [0032-longest-valid-parentheses](https://github.com/vanditv1008/Leetdsa/tree/master/0032-longest-valid-parentheses) |
 | [0062-unique-paths](https://github.com/vanditv1008/Leetdsa/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/vanditv1008/Leetdsa/tree/master/0070-climbing-stairs) |
@@ -61,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/vanditv1008/Leetdsa/tree/master/0005-longest-palindromic-substring) |
 | [0015-3sum](https://github.com/vanditv1008/Leetdsa/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/vanditv1008/Leetdsa/tree/master/0018-4sum) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/vanditv1008/Leetdsa/tree/master/0019-remove-nth-node-from-end-of-list) |
@@ -265,6 +267,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/vanditv1008/Leetdsa/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0005-longest-palindromic-substring](https://github.com/vanditv1008/Leetdsa/tree/master/0005-longest-palindromic-substring) |
 | [0014-longest-common-prefix](https://github.com/vanditv1008/Leetdsa/tree/master/0014-longest-common-prefix) |
 | [0032-longest-valid-parentheses](https://github.com/vanditv1008/Leetdsa/tree/master/0032-longest-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/vanditv1008/Leetdsa/tree/master/0049-group-anagrams) |
@@ -579,4 +582,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1148-article-views-i](https://github.com/vanditv1008/Leetdsa/tree/master/1148-article-views-i) |
 | [1683-invalid-tweets](https://github.com/vanditv1008/Leetdsa/tree/master/1683-invalid-tweets) |
 | [1757-recyclable-and-low-fat-products](https://github.com/vanditv1008/Leetdsa/tree/master/1757-recyclable-and-low-fat-products) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/vanditv1008/Leetdsa/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
